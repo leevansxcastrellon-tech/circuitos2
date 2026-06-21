@@ -1,0 +1,6 @@
+Sistema,Polos,Ceros,Frec. de Corte,Ancho de Banda,Factor Q
+"S1: Filtro Pasa Bajas (1er orden, fc=1 kHz)",-6283.20,—,997.88 Hz,997.88 Hz,—
+"S2: Filtro Pasa Altas (1er orden, fc=1 kHz)",-6283.20,0.00,998.45 Hz,998.45 Hz,—
+"S3: Filtro Pasa Banda (2° orden, f0=1 kHz, Q=5)","-628.32±6251.69j, -628.32±6251.69j",0.00,905.18 Hz | 1104.76 Hz,199.58 Hz,5.000
+"S4: Filtro Notch (f0=1 kHz, Q=5)","-628.32±6251.69j, -628.32±6251.69j","-0.00±6283.19j, 0.00±6283.19j",904.78 Hz | 1105.24 Hz,200.46 Hz,5.000
+"S5: Sistema Resonante 2° Orden (ζ=0.1, Q=5)","-628.32±6251.69j, -628.32±6251.69j",—,884.00 Hz | 1085.61 Hz,201.61 Hz,5.000
